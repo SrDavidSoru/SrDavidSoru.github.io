@@ -1,0 +1,91 @@
+:root {
+    --morado-claro: #7601be;
+    --morado-oscuro: #29013f;
+    --morado-marco: #8b138f;
+    --rojo-sombra: #ff001e;
+    --rojo-oscuro: #891011;
+}
+
+@font-face {
+  font-family: 'constantia-regular';
+  src: url('../fonts/CONSTAN.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'constantia-bold';
+  src: url('../fonts/CONSTANB.TTF') format('truetype');
+  font-weight: normal;
+  font-style: bold;
+}
+
+@font-face {
+  font-family: 'constantia-italic';
+  src: url('../fonts/CONSTANI.TTF') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: 'constantia-bolditalic';
+  src: url('../fonts/CONSTANZ.TTF') format('truetype');
+  font-weight: normal;
+  font-style: italic;
+}
+
+#navbar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    background-color: var(--morado-oscuro);
+    padding: 2em;
+}
+
+#titulo-centro {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#titulo-centro > h2 {
+    color: #FFFFFF;
+    font-family: 'constantia-bolditalic';
+    filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
+}
+
+#titulo1txt {
+    font-size: 3em;
+}
+
+#titulo2txt {
+    font-size: 4em;
+}
+
+#titulo-centro > img {
+    max-width: 200px;
+    filter: drop-shadow(1px 1px 3px #FFFFFF);
+}
+
+#container {
+    position: relative;
+    overflow: hidden;
+    height: 100vh;
+}
+
+#bg-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
