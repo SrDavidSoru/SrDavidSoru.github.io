@@ -10,6 +10,20 @@ div {
     overflow-x: hidden;
 }
 
+body::-webkit-scrollbar {
+  width: 12px;               /* width of the entire scrollbar */
+}
+
+body::-webkit-scrollbar-track {
+  background: #29013f;        /* color of the tracking area */
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #7601be;    /* color of the scroll thumb */
+  border-radius: 20px;       /* roundness of the scroll thumb */
+  border: 3px solid #891011;  /* creates padding around scroll thumb */
+}
+
 @font-face {
   font-family: 'constantia-regular';
   src: url('../fonts/CONSTAN.TTF') format('truetype');
@@ -155,14 +169,14 @@ div {
 .text-container > h2 {
     color: #FFFFFF;
     font-family: 'constantia-bolditalic';
-    font-size: 3em;
+    font-size: 3vw;
     filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
 }
 
 .text-container > p {
     color: #FFFFFF;
     font-family: 'constantia-regular';
-    font-size: 1.5em;
+    font-size: 1.25vw;
     filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
 }
 
@@ -182,4 +196,136 @@ a:active {
 a.card-container {
     text-decoration: none !important;
     color: inherit !important;
+}
+
+.card-container:hover {
+    animation: card-shadow 1s infinite ease-in-out;
+}
+
+@keyframes card-shadow {
+    0% {
+        filter: drop-shadow(0 0 0 var(--rojo-sombra));
+    }
+
+    50% {
+        filter: drop-shadow(2px 2px 10px #FFFFFF);
+    }
+
+    100% {
+        filter: drop-shadow(0 0 0 var(--rojo-sombra));
+    }
+}
+
+@media (max-width: 991px) {
+
+    #navbar{
+        height: auto;
+        padding: 1.25rem;
+    }
+
+    #titulo-centro img{
+        max-width: 150px;
+    }
+
+    #titulo1txt{
+        font-size: 2.2rem;
+    }
+
+    #titulo2txt{
+        font-size: 5rem;
+    }
+
+    .card-container{
+        height: 18vh;
+    }
+
+    .miniatura-container{
+        height: 18vh;
+        padding: .75rem;
+    }
+
+    .miniatura-container img{
+        width: 90%;
+    }
+
+    .text-container{
+        height: 18vh;
+        padding: .8rem;
+    }
+
+    .text-container h2{
+        font-size: 2rem;
+    }
+
+    .text-container p{
+        font-size: 1rem;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    #navbar{
+        height: auto;
+        padding: 1rem;
+    }
+
+    #titulo-centro{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #titulo-centro img{
+        max-width: 90px;
+        margin-top: .5rem;
+    }
+
+    #titulo1txt{
+        font-size: 1.4rem;
+        margin: 0;
+    }
+
+    #titulo2txt{
+        font-size: 2.7rem;
+        margin: 0;
+    }
+
+    .stream-container{
+        margin: 1rem 0;
+    }
+
+    .card-container{
+        height: auto;
+        width: 95%;
+        margin: 1rem auto;
+    }
+
+    .miniatura-container{
+        width: 100%;
+        height: auto;
+        padding: .75rem;
+        text-align: center;
+    }
+
+    .miniatura-container img{
+        width: 75%;
+        max-width: 280px;
+    }
+
+    .text-container{
+        width: 100%;
+        height: auto;
+        padding: 1rem;
+    }
+
+    .text-container h2{
+        font-size: 1.5rem;
+        margin-bottom: .5rem;
+    }
+
+    .text-container p{
+        font-size: .95rem;
+        margin-bottom: 0;
+    }
+
 }
