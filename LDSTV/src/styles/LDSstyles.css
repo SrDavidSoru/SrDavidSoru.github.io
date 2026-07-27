@@ -225,6 +225,7 @@ a.card-container {
 
     #titulo-centro img{
         max-width: 150px;
+        flex-direction: row;
     }
 
     #titulo1txt{
@@ -271,7 +272,7 @@ a.card-container {
     }
 
     #titulo-centro{
-        flex-direction: column;
+        flex-direction: row;
         text-align: center;
     }
 
@@ -301,7 +302,6 @@ a.card-container {
     }
 
     .miniatura-container{
-        width: 100%;
         height: auto;
         padding: .75rem;
         text-align: center;
