@@ -299,6 +299,7 @@ a.card-container {
         height: auto;
         width: 95%;
         margin: 1rem auto;
+        background-image: url(../img/cardframemobile.png);
     }
 
     .miniatura-container{
