@@ -6,6 +6,10 @@
     --rojo-oscuro: #891011;
 }
 
+div {
+    overflow-x: hidden;
+}
+
 @font-face {
   font-family: 'constantia-regular';
   src: url('../fonts/CONSTAN.TTF') format('truetype');
@@ -46,6 +50,10 @@
     overflow: hidden;
     background-color: var(--morado-oscuro);
     padding: 2em;
+
+    z-index: 2;
+
+    height: 20vh;
 }
 
 #titulo-centro {
@@ -65,7 +73,7 @@
 }
 
 #titulo2txt {
-    font-size: 4em;
+    font-size: 7em;
 }
 
 #titulo-centro > img {
@@ -73,19 +81,105 @@
     filter: drop-shadow(1px 1px 3px #FFFFFF);
 }
 
-#container {
+#container{
     position: relative;
-    overflow: hidden;
-    height: 100vh;
+    background: rgba(0,0,0,.55);
+    min-height: 80vh;
 }
 
-#bg-video {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    min-width: 100%;
-    min-height: 100%;
-    transform: translate(-50%, -50%);
+#bg-video{
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100vw;
+    height: 100vh;
+
     object-fit: cover;
-    z-index: -1;
+
+    z-index: -2;
+}
+
+.stream-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    margin: 10px 0;
+}
+
+
+
+.check-container {
+    background-color: #ff001e;
+    height: 25vh;
+}
+
+.card-container {
+    height: 25vh;
+    background-image: url(../img/cardframe.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-clip: border-box;
+    display: flex;
+    flex-direction: row;
+    margin: 0.5em 0;
+    overflow: hidden;
+}
+
+.miniatura-container {
+    height: 25vh;
+    display: block;
+    padding: 0 1em;
+    align-content: center;
+   
+}
+
+.miniatura-container > img {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    
+    filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
+}
+
+.text-container {
+    height: 25vh;
+    padding: 1em;
+    overflow: hidden;
+}
+
+
+.text-container > h2 {
+    color: #FFFFFF;
+    font-family: 'constantia-bolditalic';
+    font-size: 3em;
+    filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
+}
+
+.text-container > p {
+    color: #FFFFFF;
+    font-family: 'constantia-regular';
+    font-size: 1.5em;
+    filter: drop-shadow(1px 1px 3px var(--rojo-sombra));
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a,
+a:visited,
+a:hover,
+a:active {
+    text-decoration: none;
+    color: inherit;
+}
+
+a.card-container {
+    text-decoration: none !important;
+    color: inherit !important;
 }
